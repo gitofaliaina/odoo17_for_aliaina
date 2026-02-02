@@ -1,0 +1,6 @@
+Pour que le terminal accepte le venv
+
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+
+
+

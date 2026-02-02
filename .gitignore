@@ -1,0 +1,43 @@
+# Python
+*.py[co]
+__pycache__/
+*.egg-info
+
+# Virtualenvs
+venv/
+env/
+bin/
+include/
+lib/
+man/
+share/
+src/
+
+# Odoo
+odoo/filestore
+odoo/addons/base/maintenance
+/odoo.conf
+
+# Windows / Misc
+*.orig
+*~
+status
+
+# Build artifacts
+_build/
+build/
+dist/
+
+# Node / JS
+node_modules/
+jsconfig.json
+tsconfig.json
+package-lock.json
+package.json
+.husky/
+
+# GitHub configs (keep)
+!.gitignore
+!.github
+!.mailmap
+!.weblate.json
